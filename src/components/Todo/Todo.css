@@ -1,0 +1,38 @@
+.todo-contanier{
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(205, 222, 203);
+    padding: 5px;
+    border-radius: 10px;
+
+}
+.task{
+    margin: 2px;
+    padding: 5px;
+    font-weight: bold;
+
+}
+.box{
+     margin: 2px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 2px solid black; */
+    width: 90px;
+}
+.box button{
+    padding: 3px;
+    font-weight: bold;
+    background-color: #f44336;
+    border: 2px solid #f44336;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.box button:hover {
+  opacity: 0.8;
+}
